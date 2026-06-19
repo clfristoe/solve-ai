@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "TapGuide",
+    "slug": "tapguide",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4F6EF7"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.tapguide.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#4F6EF7"
+      },
+      "package": "com.tapguide.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "TapGuide needs access to your photos so you can upload screenshots of confusing apps.",
+          "cameraPermission": "TapGuide needs camera access so you can capture confusing screens directly."
+        }
+      ]
+    ],
+    "scheme": "tapguide"
+  }
+}
